@@ -1,6 +1,6 @@
-Welcome to the FLEXO wiki!
+## Welcome to the FLEXO wiki!
 
-# FLEXO Proposal
+### FLEXO Proposal
 
 [FLEXO Live]() (Coming soon!)
 
