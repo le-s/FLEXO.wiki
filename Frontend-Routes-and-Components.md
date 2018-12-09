@@ -1,0 +1,25 @@
+## Routes
+- Root
+  - App
+    - NavBar
+    - (main components)
+    - Footer
+
+- `/` - Home page
+- `/login` - Login form
+- `/signup` - Sign up form
+- `/cars` - Cars listings
+  - `CarsIndex`
+- `/cars/new` - List your car
+  - `CarsForm`
+- `/cars/:carId` - Car show page
+  - `CarsShow`
+    - `RentalForm`
+- `/users/:userId/rentals` - User's rentals
+  - `RentalsIndex`
+- `/users/:userId/rentals/:rentalId/edit` - Edit existing rental
+  - `EditRentalForm`
+- `/users/:userId/cars` - User's cars
+  - `CarsIndex`
+- `/users/:userId/cars/:carId/edit` - Edit a user's car's info
+  - `EditCarForm`
