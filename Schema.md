@@ -5,8 +5,9 @@
 |    column name     |  data type |           details          |
 |--------------------|------------|----------------------------|
 | `id`               | integer    | not null, primary key      |
-| `username`         | string     | not null, indexed, unique  |
 | `email`            | string     | not null, indexed, unique  |
+| `first_name`       | string     | not null  |
+| `last_name`        | string     | not null  |
 | `password_digest`  | string     | not null                   |
 | `session_token`    | string     | not null, indexed, unique  |
 | `created_at`       | datetime   | not null                   |
@@ -18,21 +19,27 @@
 ## `cars`
 
 
-|column name    |  data type | details |
-|---------------|------------|---------|
-| `id`          | integer    |   |
-| `year`        | integer    |   |
-| `make`        | string     |   |
-| `model`       | string     |   |
-| `owner_id`    | integer    |   |
-| `description` | string     |   |
-| `mpg`         | integer    |   |
-| `fuel_type`   | string     |   |
-| `#_of_doors`  | integer    |   |
-| `#_of_seats`  | integer    |   |
-| `mods`        | string     |   |
-| `created_at`  | datetime   | not null  |
-| `updated_at`  | datetime   | not null  |
+|column name        |  data type | details |
+|-------------------|------------|---------|
+| `id`              | integer    | not null, primary key  |
+| `owner_id`        | integer    | not null, foreign key, indexed  |
+| `year`            | integer    | not null  |
+| `make`            | string     | not null  |
+| `model`           | string     | not null  |
+| `description`     | string     |   |
+| `mpg`             | integer    | not null  |
+| `fuel_type`       | string     | not null  |
+| `#_of_doors`      | integer    | not null  |
+| `#_of_seats`      | integer    | not null  |
+| `mods`            | string     |   |
+| `bluetooth`       | boolean    | not null  |
+| `heated_seats`    | boolean    | not null  |
+| `gps`             | boolean    | not null  |
+| `automatic_trans` | boolean    | not null  |
+| `usb_ports`       | boolean    | not null  |
+| `backup_camera`   | boolean    | not null  |
+| `created_at`      | datetime   | not null  |
+| `updated_at`      | datetime   | not null  |
 
 - `owner_id` refers to `users`
 - index on `owner_id`
@@ -41,12 +48,12 @@
 
 
 |column name     |  data type | details |
-|----------------|------------|---|
-| `id`           | integer    |   |
-| `car_id`       | integer    |   |
-| `renter_id`    | integer    |   |
-| `reserve_date` | date       |   |
-| `return_date`  | date       |   |
+|----------------|------------|---------|
+| `id`           | integer    | not null, primary key  |
+| `car_id`       | integer    | not null, foreign key, indexed  |
+| `renter_id`    | integer    | not null, foreign key, indexed  |
+| `reserve_date` | date       | not null  |
+| `return_date`  | date       | not null  |
 | `created_at`   | datetime   | not null  |
 | `updated_at`   | datetime   | not null  |
 
@@ -59,12 +66,12 @@
 
 
 |column name       |  data type | details |
-|------------------|------------|---|
-| `id`             | integer    |   |
-| `author_id`      | integer    |   |
-| `rental_id`      | integer    |   |
-| `body`           | text       |   |
-| `rating`         | integer    |   |
+|------------------|------------|---------|
+| `id`             | integer    | not null, primary key  |
+| `author_id`      | integer    | not null, foreign key, indexed  |
+| `rental_id`      | integer    | not null, foreign key, indexed  |
+| `body`           | text       | not null  |
+| `rating`         | integer    | not null  |
 | `created_at`     | datetime   | not null  |
 | `updated_at`     | datetime   | not null  |
 
