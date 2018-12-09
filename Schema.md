@@ -26,18 +26,24 @@
 | `year`            | integer    | not null  |
 | `make`            | string     | not null  |
 | `model`           | string     | not null  |
-| `description`     | string     |   |
+| `price`           | integer    | not null  |
+| `description`     | text       | not null  |
 | `mpg`             | integer    | not null  |
 | `fuel_type`       | string     | not null  |
 | `#_of_doors`      | integer    | not null  |
 | `#_of_seats`      | integer    | not null  |
-| `mods`            | string     |   |
 | `bluetooth`       | boolean    | not null  |
+| `auxiliary_input` | boolean    | not null  |
 | `heated_seats`    | boolean    | not null  |
 | `gps`             | boolean    | not null  |
 | `automatic_trans` | boolean    | not null  |
 | `usb_ports`       | boolean    | not null  |
 | `backup_camera`   | boolean    | not null  |
+| `mods`            | text       |   |
+| `address`         | string     | not null  |
+| `city`            | string     | not null  |
+| `state`           | string     | not null  |
+| `zipcode`         | integer    | not null  |
 | `created_at`      | datetime   | not null  |
 | `updated_at`      | datetime   | not null  |
 
@@ -69,7 +75,7 @@
 |------------------|------------|---------|
 | `id`             | integer    | not null, primary key  |
 | `author_id`      | integer    | not null, foreign key, indexed  |
-| `rental_id`      | integer    | not null, foreign key, indexed  |
+| `cars_id`        | integer    | not null, foreign key, indexed  |
 | `body`           | text       | not null  |
 | `rating`         | integer    | not null  |
 | `created_at`     | datetime   | not null  |
