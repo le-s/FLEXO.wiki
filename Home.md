@@ -5,6 +5,6 @@ Welcome to the FLEXO wiki!
 - [MVP List](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
-- [Frontend routes and components]()
-- [Backend routes]()
+- [Frontend routes and components](frontend-routes-and-components)
+- [Backend routes](backend-routes)
 
