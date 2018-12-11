@@ -13,21 +13,20 @@
 
 ### `CARS`
 - `GET /api/cars` - Get list of all cars 
-- `GET /api/cars/:id` - Displays single car
+- `GET /api/cars/:id/rentals` - Displays all rentals for a given car
 - `POST /api/cars` - Create a car listing
 - `PATCH /api/cars/:id` - Edit a car listing
 - `DELETE /api/cars/:id` - Remove car listing
 
 ### `RENTALS`
 - `GET /api/rentals` - Gets all rentals relevant to user 
-- `POST /api/cars/:id/rentals` - Rent a car
-- `PATCH /api/rentals/:id` - Edit a rental
+- `POST /api/rentals` - Rent a car
 - `DELETE /api/rentals/:id` - Cancel rental
 
 ### `REVIEWS`
 - `GET /api/reviews` - Returns relevent reviews (filtered by car) 
-- `POST /api/cars/:id/reviews` - Create review for car
-- `PATCH /api/cars/:id/reviews` - Edit review
-- `DELETE /api/cars/:id/reviews` - Delete review
+- `POST /api/reviews` - Create review for car
+- `PATCH /api/reviews/:id` - Edit review
+- `DELETE /api/reviews/:id` - Delete review
 
 
