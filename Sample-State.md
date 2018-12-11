@@ -1,4 +1,4 @@
-```
+```js
 {
   entities: {
     users: {
@@ -18,44 +18,46 @@
     cars: {
       1: {
         id: 1,
-        owner_id: 1,
+        ownerId: 1,
         year: 2000,
         make: 'Mazda',
         model: 'Miata',
         price: 50,
         description: 'Like a go kart',
         mpg: 20,
-        fuel_type: 'Gas',
-        #_of_doors: 2,
-        #_of_seats: 2,
+        fuelType: 'Gas',
+        numOfDoors: 2,
+        numOfSeats: 2,
         bluetooth: false,
-        auxiliary_input: true,
-        heated_seats: false,
+        auxiliaryInput: true,
+        heatedSeats: false,
         gps: false,
-        automatic_trans: false,
-        usb_ports: true,
-        backup_camera: false,
+        automaticTrans: false,
+        usb: true,
+        backupCamera: false,
         mods: 'coilovers, roll bar, flares'
         address: '1 Something road',
         city: 'San Francisco',
         state: 'CA',
         zipcode: 94101
+        longitude: 37.7989,
+        latitude: -122.4012,
       }
     },
     rentals: {
       1: {
         id: 1,
-        car_id: 1,
-        renter_id: 2,
-        reserve_date: 2018-12-18,
-        return_date: 2018-12-20,
+        carId: 1,
+        renterId: 2,
+        reserveDate: 2018-12-18,
+        returnDate: 2018-12-20,
       }
     },
     reviews: {
       1: {
         id: 1,
-        author_id: 2,
-        cars_id: 1,
+        authorId: 2,
+        carId: 1,
         body: 'It was kinda slow, but fun on turns',
         rating: 5
       }
