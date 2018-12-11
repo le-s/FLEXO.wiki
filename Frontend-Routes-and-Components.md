@@ -10,14 +10,16 @@
 - `/signup` - Sign up form
 - `/cars` - Cars listings
   - `CarsIndex`
+    - `CarIndexItem`
 - `/cars/new` - List your car
   - `CarsForm`
 - `/cars/:carId` - Car show page
   - `CarsShow`
     - `RentalForm`
-- `/users/:userId/rentals` - User's rentals
+- `/rentals` - User's rentals
   - `RentalsIndex`
-- `/users/:userId/rentals/:rentalId/edit` - Edit existing rental
+    - `RentalIndexItem`
+- `/rentals/:rentalId/edit` - Edit existing rental
   - `EditRentalForm`
 - `/users/:userId/cars` - User's cars
   - `CarsIndex`
