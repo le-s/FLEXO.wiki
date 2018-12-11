@@ -2,7 +2,7 @@
 
 ## `users`
 
-|    column name     |  data type |           details          |
+|    column name     | data type  |           details          |
 |--------------------|------------|----------------------------|
 | `id`               | integer    | not null, primary key      |
 | `email`            | string     | not null, indexed, unique  |
@@ -19,7 +19,7 @@
 ## `cars`
 
 
-|column name        |  data type | details |
+|column name        | data type  | details |
 |-------------------|------------|---------|
 | `id`              | integer    | not null, primary key  |
 | `owner_id`        | integer    | not null, foreign key, indexed  |
@@ -30,8 +30,8 @@
 | `description`     | text       | not null  |
 | `mpg`             | integer    | not null  |
 | `fuel_type`       | string     | not null  |
-| `#_of_doors`      | integer    | not null  |
-| `#_of_seats`      | integer    | not null  |
+| `num_of_doors`      | integer    | not null  |
+| `num_of_seats`      | integer    | not null  |
 | `bluetooth`       | boolean    | not null  |
 | `auxiliary_input` | boolean    | not null  |
 | `heated_seats`    | boolean    | not null  |
@@ -44,16 +44,19 @@
 | `city`            | string     | not null  |
 | `state`           | string     | not null  |
 | `zipcode`         | integer    | not null  |
+| `longitude`       | float      | not null  |
+| `latitude`        | float      | not null  |
 | `created_at`      | datetime   | not null  |
 | `updated_at`      | datetime   | not null  |
 
 - `owner_id` refers to `users`
 - index on `owner_id`
+- index on `city`
 
 ## `rentals`
 
 
-|column name     |  data type | details |
+|column name     | data type  | details |
 |----------------|------------|---------|
 | `id`           | integer    | not null, primary key  |
 | `car_id`       | integer    | not null, foreign key, indexed  |
@@ -71,17 +74,17 @@
 ## `reviews`
 
 
-|column name       |  data type | details |
+|column name       | data type  | details |
 |------------------|------------|---------|
 | `id`             | integer    | not null, primary key  |
 | `author_id`      | integer    | not null, foreign key, indexed  |
-| `cars_id`        | integer    | not null, foreign key, indexed  |
+| `car_id`        | integer    | not null, foreign key, indexed  |
 | `body`           | text       | not null  |
 | `rating`         | integer    | not null  |
 | `created_at`     | datetime   | not null  |
 | `updated_at`     | datetime   | not null  |
 
 - `author_id` refers to `users`
-- `rental_id` refers to `rentals`
+- `car_id` refers to `cars`
 - index of `author_id`
 - index of `rental_id`
