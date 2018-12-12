@@ -13,6 +13,7 @@
 
 ### `CARS`
 - `GET /api/cars` - Get list of all cars 
+- `GET /api/cars/:id` - Displays car show page
 - `GET /api/cars/:id/rentals` - Displays all rentals for a given car
 - `POST /api/cars` - Create a car listing
 - `PATCH /api/cars/:id` - Edit a car listing
