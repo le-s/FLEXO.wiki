@@ -22,6 +22,6 @@
 - `/rentals/:rentalId/edit` - Edit existing rental
   - `EditRentalForm`
 - `/users/:userId/cars` - User's cars
-  - `CarsIndex`
+  - `UserCarsIndex`
 - `/cars/:carId/edit` - Edit a user's car's info
   - `EditCarForm`
