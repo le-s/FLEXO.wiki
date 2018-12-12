@@ -87,4 +87,4 @@
 - `author_id` refers to `users`
 - `car_id` refers to `cars`
 - index of `author_id`
-- index of `rental_id`
+- index of `car_id`
