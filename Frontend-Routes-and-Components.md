@@ -23,5 +23,5 @@
   - `EditRentalForm`
 - `/users/:userId/cars` - User's cars
   - `CarsIndex`
-- `/users/:userId/cars/:carId/edit` - Edit a user's car's info
+- `/cars/:carId/edit` - Edit a user's car's info
   - `EditCarForm`
