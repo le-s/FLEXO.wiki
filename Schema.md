@@ -30,8 +30,8 @@
 | `description`     | text       | not null  |
 | `mpg`             | integer    | not null  |
 | `fuel_type`       | string     | not null  |
-| `num_of_doors`      | integer    | not null  |
-| `num_of_seats`      | integer    | not null  |
+| `num_doors`       | integer    | not null  |
+| `num_seats`       | integer    | not null  |
 | `bluetooth`       | boolean    | not null  |
 | `auxiliary_input` | boolean    | not null  |
 | `heated_seats`    | boolean    | not null  |
