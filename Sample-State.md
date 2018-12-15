@@ -35,13 +35,13 @@
         automaticTrans: false,
         usb: true,
         backupCamera: false,
-        mods: 'coilovers, roll bar, flares'
+        mods: 'coilovers, roll bar, flares',
         address: '1 Something road',
         city: 'San Francisco',
         state: 'CA',
         zipcode: 94101,
         longitude: 37.7989,
-        latitude: -122.4012,
+        latitude: -122.4012
       }
     },
     rentals: {
