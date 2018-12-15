@@ -33,7 +33,7 @@
         heatedSeats: false,
         gps: false,
         automaticTrans: false,
-        usb: true,
+        usbPorts: true,
         backupCamera: false,
         mods: 'coilovers, roll bar, flares',
         address: '1 Something road',
