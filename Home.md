@@ -2,7 +2,7 @@
 
 ## FLEXO Proposal
 
-[FLEXO Live]() (Coming soon!)
+[FLEXO Live](https://flex-o.herokuapp.com/#/)
 
 - [MVP List](mvp-list)
 - [Schema](schema)
